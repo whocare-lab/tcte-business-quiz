@@ -2,8 +2,8 @@
 
 題庫 v2.0-rc1 · 2026/12/26。最新訂正以網頁版為準。
 
-- [開啟網頁](https://whocare-lab.github.io/tcte-business-quiz/)（候選版發布前仍為舊版）
-- [下載電腦版](https://github.com/whocare-lab/tcte-business-quiz/releases/latest)（發布後提供 ZIP）
+- [開啟網頁](https://whocare-lab.github.io/tcte-business-quiz/)
+- [下載電腦版](https://github.com/whocare-lab/tcte-business-quiz/releases/latest)
 - [回報錯題與要求下架](https://github.com/whocare-lab/tcte-business-quiz/issues/new)
 
 ## 第一次陪孩子練習
